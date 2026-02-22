@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/wow.min.css" />
+    <link rel="stylesheet" href="css/animate.min.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/mdb.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <header class="text-center">
+        <h1>Cruds</h1>
+        <p>CREATE UPDATE DELETE SEARCH READ</p>
+      </header>
+
+      <main class="main">
+        <input type="text" id="title" placeholder="title" />
+        <div>
+          <input type="number" onkeyup="getTotal()" id="price" placeholder="price" />
+          <input type="number" onkeyup="getTotal()" id="tax" placeholder="tax" />
+          <input type="number" onkeyup="getTotal()" id="ads" placeholder="ads" />
+          <input type="number" onkeyup="getTotal()" id="discount" placeholder="discount" />
+          <small id="total"  class="output"></small>
+          <input type="number" id="count" placeholder="count" />
+        </div>
+        <input type="text" id="category"  placeholder="category" />
+        <button id="submit">create</button>
+        <input type="text" id="search" onkeyup="getSearchMode(id)"  placeholder="search" />
+        <div>
+          <button onclick="getSearchMode(id)" id="title" >search by title</button>
+          <button onclick="getSearchMode(id)" id="category" >search by category</button>
+        </div>
+      </main>
+    </div>
+
+
+    <div class="container">
+          <table>
+    <thead class="thead-dark text-center">
+        <tr>
+            <th>Title</th>
+            <th>Price</th>
+            <th>Tax</th>
+            <th>Ads</th>
+            <th>Discount</th>
+            <th>Total</th>
+            <th>Category</th>
+            <th>Update</th>
+            <th>Delete</th>
+        </tr>
+    </thead>
+
+    <tbody id="tbody">
+        <tr>
+            <td>Laptop</td>
+            <td>1000</td>
+            <td>100</td>
+            <td>50</td>
+            <td>20</td>
+            <td>1130</td>
+            <td>Electronics</td>
+            <td><button class="update-btn">Update</button></td>
+            <td><button class="delete-btn" >Delete</button></td>
+        </tr>
+
+        <tr>
+            <td>Phone</td>
+            <td>500</td>
+            <td>50</td>
+            <td>20</td>
+            <td>10</td>
+            <td>560</td>
+            <td>Mobile</td>
+            <td><button class="update-btn">Update</button></td>
+            <td><button class="delete-btn">Delete</button></td>
+        </tr>
+    </tbody>
+</table>
+    </div>
+
+
+
+
+
+
+
+
+
+
+    <script src="js/all.min.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script>
+      new WOW().init();
+    </script>
+    <script src="js/jquery.slim.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/mdb.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
